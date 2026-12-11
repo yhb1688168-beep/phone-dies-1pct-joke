@@ -1,3 +1,4 @@
+// Phone Dies at 1%: One-Line Joke Contest
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
